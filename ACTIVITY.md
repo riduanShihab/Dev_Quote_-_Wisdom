@@ -91,3 +91,4 @@
 | `2026-11-27 20:36:46 UTC` | **Day 87** | _"The nearer a man comes to a calm mind, the closer he is to strength."_ | **Marcus Aurelius** | `Wisdom & Mindset` (🌐 Live API (ZenQuotes)) |
 | `2026-11-28 06:00:11 UTC` | **Day 88** | _"I Was Influenced A Lot By Those Around Me - There Was A Lot Of Singing That Went On In The Cotton Fields."_ | **Willie Nelson** | `Philosophy & Growth` (🌐 Live API (DummyJSON)) |
 | `2026-11-28 19:28:49 UTC` | **Day 89** | _"We think too much and feel too little."_ | **Charlie Chaplin** | `Wisdom & Mindset` (🌐 Live API (ZenQuotes)) |
+| `2026-11-29 05:17:08 UTC` | **Day 90** | _"Code never lies, comments sometimes do."_ | **Ron Jeffries** | `Clean Code` (📚 Curated Archive) |
