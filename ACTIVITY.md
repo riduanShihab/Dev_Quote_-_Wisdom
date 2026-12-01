@@ -94,3 +94,4 @@
 | `2026-11-29 05:17:08 UTC` | **Day 90** | _"Code never lies, comments sometimes do."_ | **Ron Jeffries** | `Clean Code` (📚 Curated Archive) |
 | `2026-11-29 19:51:50 UTC` | **Day 91** | _"Enjoy when you can, and endure when you must."_ | **Johann Wolfgang von Goethe** | `Wisdom & Mindset` (🌐 Live API (ZenQuotes)) |
 | `2026-11-30 05:52:15 UTC` | **Day 92** | _"Happiness comes when you believe in what you are doing, know what you are doing, and love what you are doing."_ | **Brian Tracy** | `Wisdom & Mindset` (🌐 Live API (ZenQuotes)) |
+| `2026-12-01 00:53:04 UTC` | **Day 93** | _"Without requirements or design, programming is the art of adding bugs to an empty text file."_ | **Louis Srygley** | `Architecture` (📚 Curated Archive) |
