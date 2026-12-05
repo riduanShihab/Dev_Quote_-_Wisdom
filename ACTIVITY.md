@@ -98,3 +98,4 @@
 | `2026-12-02 09:59:55 UTC` | **Day 94** | _"Miracles Do Not, In Fact, Break The Laws Of Nature."_ | **C. S. Lewis** | `Philosophy & Growth` (🌐 Live API (DummyJSON)) |
 | `2026-12-03 14:22:27 UTC` | **Day 95** | _"Every great developer you know got there by solving problems they were unqualified to solve until they actually did it."_ | **Patrick McKenzie** | `Growth` (📚 Curated Archive) |
 | `2026-12-04 12:41:01 UTC` | **Day 96** | _"Experience is the name everyone gives to their mistakes."_ | **Oscar Wilde** | `Wisdom` (📚 Curated Archive) |
+| `2026-12-05 05:47:08 UTC` | **Day 97** | _"You must either modify your dreams or magnify your skills."_ | **Jim Rohn** | `Wisdom & Mindset` (🌐 Live API (ZenQuotes)) |
