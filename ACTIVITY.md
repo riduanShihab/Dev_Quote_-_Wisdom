@@ -99,3 +99,4 @@
 | `2026-12-03 14:22:27 UTC` | **Day 95** | _"Every great developer you know got there by solving problems they were unqualified to solve until they actually did it."_ | **Patrick McKenzie** | `Growth` (📚 Curated Archive) |
 | `2026-12-04 12:41:01 UTC` | **Day 96** | _"Experience is the name everyone gives to their mistakes."_ | **Oscar Wilde** | `Wisdom` (📚 Curated Archive) |
 | `2026-12-05 05:47:08 UTC` | **Day 97** | _"You must either modify your dreams or magnify your skills."_ | **Jim Rohn** | `Wisdom & Mindset` (🌐 Live API (ZenQuotes)) |
+| `2026-12-05 19:48:40 UTC` | **Day 98** | _"Controlling complexity is the essence of computer programming."_ | **Brian Kernighan** | `Architecture` (📚 Curated Archive) |
