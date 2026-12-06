@@ -100,3 +100,4 @@
 | `2026-12-04 12:41:01 UTC` | **Day 96** | _"Experience is the name everyone gives to their mistakes."_ | **Oscar Wilde** | `Wisdom` (📚 Curated Archive) |
 | `2026-12-05 05:47:08 UTC` | **Day 97** | _"You must either modify your dreams or magnify your skills."_ | **Jim Rohn** | `Wisdom & Mindset` (🌐 Live API (ZenQuotes)) |
 | `2026-12-05 19:48:40 UTC` | **Day 98** | _"Controlling complexity is the essence of computer programming."_ | **Brian Kernighan** | `Architecture` (📚 Curated Archive) |
+| `2026-12-06 05:31:33 UTC` | **Day 99** | _"There are no shortcuts to any place worth going."_ | **Beverly Sills** | `Wisdom & Mindset` (🌐 Live API (ZenQuotes)) |
