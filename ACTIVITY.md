@@ -103,3 +103,4 @@
 | `2026-12-06 05:31:33 UTC` | **Day 99** | _"There are no shortcuts to any place worth going."_ | **Beverly Sills** | `Wisdom & Mindset` (🌐 Live API (ZenQuotes)) |
 | `2026-12-06 19:48:12 UTC` | **Day 100** | _"Small daily improvements over time lead to stunning results."_ | **Robin Sharma** | `Habits` (📚 Curated Archive) |
 | `2026-12-07 05:53:59 UTC` | **Day 101** | _"He who sleeps without offering the night prayer, may he never enjoy a sound sleep."_ | **Umar ibn Al-Khattāb (R.A)** | `Philosophy & Growth` (🌐 Live API (DummyJSON)) |
+| `2026-12-08 01:08:46 UTC` | **Day 102** | _"Any fool can write code that a computer can understand. Good programmers write code that humans can understand."_ | **Martin Fowler** | `Clean Code` (📚 Curated Archive) |
