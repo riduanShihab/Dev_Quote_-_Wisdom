@@ -114,3 +114,4 @@
 | `2026-12-15 09:23:27 UTC` | **Day 110** | _"Talk is cheap. Show me the code."_ | **Linus Torvalds** | `Engineering` (📚 Curated Archive) |
 | `2026-12-16 05:30:51 UTC` | **Day 111** | _"Confidence is what you have before you understand the problem."_ | **Woody Allen** | `Wisdom & Mindset` (🌐 Live API (ZenQuotes)) |
 | `2026-12-16 20:42:56 UTC` | **Day 112** | _"Your problem isn't the problem. Your reaction is the problem."_ | **Unknown** | `Wisdom & Mindset` (🌐 Live API (ZenQuotes)) |
+| `2026-12-17 04:27:00 UTC` | **Day 113** | _"Clean code always looks like it was written by someone who cares."_ | **Robert C. Martin** | `Craftsmanship` (📚 Curated Archive) |
