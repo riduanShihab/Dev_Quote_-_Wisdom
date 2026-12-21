@@ -123,3 +123,4 @@
 | `2026-12-20 03:25:28 UTC` | **Day 119** | _"By words the mind is winged."_ | **Aristophanes** | `Wisdom & Mindset` (🌐 Live API (ZenQuotes)) |
 | `2026-12-20 16:43:35 UTC` | **Day 120** | _"If We Open A Quarrel Between Past And Present, We Shall Find That We Have Lost The Future."_ | **Winston Churchill** | `Philosophy & Growth` (🌐 Live API (DummyJSON)) |
 | `2026-12-21 03:44:32 UTC` | **Day 121** | _"Great minds are always feared by lesser minds."_ | **Dan Brown** | `Wisdom & Mindset` (🌐 Live API (ZenQuotes)) |
+| `2026-12-21 20:43:54 UTC` | **Day 122** | _"If you cannot explain something in simple terms, you don't understand it."_ | **Richard Feynman** | `Philosophy` (📚 Curated Archive) |
