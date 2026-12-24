@@ -129,3 +129,4 @@
 | `2026-12-23 04:35:30 UTC` | **Day 125** | _"The power of human thought grows exponentially with the number of minds that share that thought."_ | **Dan Brown** | `Wisdom & Mindset` (🌐 Live API (ZenQuotes)) |
 | `2026-12-23 18:35:53 UTC` | **Day 126** | _"A man should do his job so well that the living, the dead, and the unborn could do it no better."_ | **Martin Luther King, Jr.** | `Wisdom & Mindset` (🌐 Live API (ZenQuotes)) |
 | `2026-12-24 04:41:16 UTC` | **Day 127** | _"In the middle of chaos lies opportunity."_ | **Bruce Lee** | `Wisdom & Mindset` (🌐 Live API (ZenQuotes)) |
+| `2026-12-24 18:13:47 UTC` | **Day 128** | _"Fix the cause, not the symptom."_ | **Steve Maguire** | `Debugging` (📚 Curated Archive) |

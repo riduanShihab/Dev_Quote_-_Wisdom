@@ -1,13 +1,13 @@
 {
-  "currentStreak": 127,
-  "longestStreak": 127,
-  "totalCommits": 127,
+  "currentStreak": 128,
+  "longestStreak": 128,
+  "totalCommits": 128,
   "startDate": "2026-10-16",
-  "lastUpdated": "2026-12-24 04:41:16 UTC",
-  "lastQuote": "In the middle of chaos lies opportunity.",
-  "lastAuthor": "Bruce Lee",
-  "lastCategory": "Wisdom & Mindset",
-  "lastSource": "🌐 Live API (ZenQuotes)",
+  "lastUpdated": "2026-12-24 18:13:47 UTC",
+  "lastQuote": "Fix the cause, not the symptom.",
+  "lastAuthor": "Steve Maguire",
+  "lastCategory": "Debugging",
+  "lastSource": "📚 Curated Archive",
   "currentTier": "⚡ Veteran",
   "nextGoal": 180
 }
