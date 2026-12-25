@@ -1,13 +1,13 @@
 {
-  "currentStreak": 128,
-  "longestStreak": 128,
-  "totalCommits": 128,
+  "currentStreak": 129,
+  "longestStreak": 129,
+  "totalCommits": 129,
   "startDate": "2026-10-16",
-  "lastUpdated": "2026-12-24 18:13:47 UTC",
-  "lastQuote": "Fix the cause, not the symptom.",
-  "lastAuthor": "Steve Maguire",
-  "lastCategory": "Debugging",
-  "lastSource": "📚 Curated Archive",
+  "lastUpdated": "2026-12-25 04:23:04 UTC",
+  "lastQuote": "The more something scares you, the more you should do it.",
+  "lastAuthor": "Mark Manson",
+  "lastCategory": "Wisdom & Mindset",
+  "lastSource": "🌐 Live API (ZenQuotes)",
   "currentTier": "⚡ Veteran",
   "nextGoal": 180
 }

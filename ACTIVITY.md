@@ -130,3 +130,4 @@
 | `2026-12-23 18:35:53 UTC` | **Day 126** | _"A man should do his job so well that the living, the dead, and the unborn could do it no better."_ | **Martin Luther King, Jr.** | `Wisdom & Mindset` (🌐 Live API (ZenQuotes)) |
 | `2026-12-24 04:41:16 UTC` | **Day 127** | _"In the middle of chaos lies opportunity."_ | **Bruce Lee** | `Wisdom & Mindset` (🌐 Live API (ZenQuotes)) |
 | `2026-12-24 18:13:47 UTC` | **Day 128** | _"Fix the cause, not the symptom."_ | **Steve Maguire** | `Debugging` (📚 Curated Archive) |
+| `2026-12-25 04:23:04 UTC` | **Day 129** | _"The more something scares you, the more you should do it."_ | **Mark Manson** | `Wisdom & Mindset` (🌐 Live API (ZenQuotes)) |
