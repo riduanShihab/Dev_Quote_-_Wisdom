@@ -133,3 +133,4 @@
 | `2026-12-25 04:23:04 UTC` | **Day 129** | _"The more something scares you, the more you should do it."_ | **Mark Manson** | `Wisdom & Mindset` (🌐 Live API (ZenQuotes)) |
 | `2026-12-25 18:14:54 UTC` | **Day 130** | _"What a book a devil's chaplain might write on the clumsy, wasteful, blundering, low, and horribly cruel work of nature!"_ | **Charles Darwin** | `Wisdom & Mindset` (🌐 Live API (ZenQuotes)) |
 | `2026-12-26 04:21:19 UTC` | **Day 131** | _"The most effective debugging tool is still careful thought, coupled with judiciously placed print statements."_ | **Brian Kernighan** | `Debugging` (📚 Curated Archive) |
+| `2026-12-26 17:14:58 UTC` | **Day 132** | _"Of all men's miseries the bitterest is this: to know so much and to have control over nothing."_ | **Herodotus** | `Wisdom & Mindset` (🌐 Live API (ZenQuotes)) |
