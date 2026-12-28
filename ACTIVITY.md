@@ -137,3 +137,4 @@
 | `2026-12-27 03:59:31 UTC` | **Day 133** | _"Today you are you, that is truer than true. There is no one alive who is you-er than you."_ | **Dr. Seuss** | `Wisdom & Mindset` (🌐 Live API (ZenQuotes)) |
 | `2026-12-27 17:44:01 UTC` | **Day 134** | _"Software and cathedrals are much the same – first we build them, then we pray."_ | **Sam Redwine** | `Architecture` (📚 Curated Archive) |
 | `2026-12-28 04:29:29 UTC` | **Day 135** | _"A good master leads you to the true master within. Only that master, who is your own higher self, can adequately answer all questions."_ | **Ming-Dao Deng** | `Wisdom & Mindset` (🌐 Live API (ZenQuotes)) |
+| `2026-12-28 21:55:48 UTC` | **Day 136** | _"You can't climb the ladder of success with your hands in your pockets."_ | **Arnold Schwarzenegger** | `Wisdom & Mindset` (🌐 Live API (ZenQuotes)) |
